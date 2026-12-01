@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velocidade Exata</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container-jogo" id="app">
+    <!-- Cabeçalho com placar, tempo e botão de tema -->
+    <header class="cabecalho">
+      <div class="titulo-area">
+        <h1>Velocidade Exata</h1>
+        <span class="subtitulo">Matemática • Adição e Subtração</span>
+      </div>
+      <div class="controles-topo">
+        <button type="button" id="btn-tema" class="btn-secundario" aria-label="Alternar tema claro e escuro">
+          Tema
+        </button>
+      </div>
+    </header>
+
+    <!-- Painel de informações da corrida -->
+    <section class="painel-status" aria-label="Status da corrida">
+      <div class="cartao-status">
+        <span class="rotulo">Rodada</span>
+        <strong id="texto-rodada">1 / 10</strong>
+      </div>
+      <div class="cartao-status">
+        <span class="rotulo">Velocidade</span>
+        <strong id="texto-velocidade">60 km/h</strong>
+      </div>
+      <div class="cartao-status">
+        <span class="rotulo">Tempo</span>
+        <strong id="texto-tempo">03:00</strong>
+      </div>
+      <div class="cartao-status">
+        <span class="rotulo">Pontos</span>
+        <strong id="texto-pontos">0</strong>
+      </div>
+    </section>
+
+    <!-- Cenário visual da estrada à noite -->
+    <section class="pista-cenario" aria-label="Pista de corrida noturna">
+      <div class="ceu-noturno">
+        <div class="lua"></div>
+        <div class="estrela estrela-1"></div>
+        <div class="estrela estrela-2"></div>
+        <div class="estrela estrela-3"></div>
+        <div class="estrela estrela-4"></div>
+        <div class="montanhas"></div>
+      </div>
+
+      <div class="estrada">
+        <div class="faixas-estrada" id="faixas-estrada"></div>
+        <div class="linha-chegada" id="linha-chegada" title="Linha de chegada"></div>
+
+        <!-- Carro do jogador -->
+        <div class="carro-jogador" id="carro-jogador" role="img" aria-label="Carro de corrida">
+          <div class="farol-luz"></div>
+          <div class="carro-corpo">
+            <div class="carro-teto"></div>
+            <div class="carro-janela"></div>
+          </div>
+          <div class="roda roda-tras"></div>
+          <div class="roda roda-frente"></div>
+        </div>
+      </div>
+
+      <!-- Barra de progresso até a linha de chegada -->
+      <div class="barra-progresso-container" aria-label="Progresso até a linha de chegada">
+        <div class="barra-progresso-preenchimento" id="barra-progresso"></div>
+      </div>
+    </section>
+
+    <!-- Tela inicial -->
+    <section class="tela-cartao" id="tela-inicio">
+      <h2>Pronto para acelerar na estrada noturna?</h2>
+      <p>
+        Resolva <strong>10 desafios</strong> de adição e subtração para cruzar a linha de chegada antes que o tempo acabe!
+      </p>
+      <ul class="lista-regras">
+        <li><strong>Acertou:</strong> ganha turbo e aumenta a velocidade.</li>
+        <li><strong>Errou:</strong> o carro freia e você perde segundos preciosos.</li>
+      </ul>
+      <button type="button" id="btn-iniciar" class="btn-principal">
+        Começar Corrida
+      </button>
+    </section>
+
+    <!-- Área ativa do desafio -->
+    <section class="tela-cartao oculto" id="tela-jogo">
+      <div class="etiqueta-tipo" id="etiqueta-tipo">Múltipla Escolha</div>
+      <h2 class="enunciado-conta" id="enunciado-conta">15 + 27 = ?</h2>
+
+      <div class="grade-opcoes" id="grade-opcoes">
+        <!-- Botões de resposta são criados pelo game.js -->
+      </div>
+
+      <div class="caixa-feedback oculto" id="caixa-feedback" role="status" aria-live="polite">
+        <p id="texto-feedback"></p>
+        <button type="button" id="btn-proximo" class="btn-principal">
+          Próxima Rodada
+        </button>
+      </div>
+    </section>
+
+    <!-- Tela final (vitória ou tempo esgotado) -->
+    <section class="tela-cartao oculto" id="tela-fim">
+      <h2 id="titulo-fim">Você cruzou a linha de chegada!</h2>
+      <p id="mensagem-fim"></p>
+      <div class="resumo-final">
+        <div><span>Pontuação:</span> <strong id="fim-pontos">0 / 100</strong></div>
+        <div><span>Acertos:</span> <strong id="fim-acertos">0 de 10</strong></div>
+        <div><span>Tempo gasto:</span> <strong id="fim-tempo">00:00</strong></div>
+      </div>
+      <button type="button" id="btn-reiniciar" class="btn-principal">
+        Jogar Novamente
+      </button>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
