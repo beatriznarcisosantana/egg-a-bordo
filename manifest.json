@@ -1,16 +1,16 @@
 {
-  "slug": "meu-jogo",
-  "title": "Nome do meu jogo",
-  "author": "Seu nome",
-  "authorClass": "Sua turma",
+  "slug": "velocidade-exata",
+  "title": "Velocidade Exata",
+  "author": "Beatriz",
+  "authorClass": "8B",
   "discipline": "Matemática",
-  "grades": ["6º", "7º"],
-  "tags": ["palavra-chave", "outra-palavra"],
-  "description": "Uma frase curta que explica o que o jogo ensina.",
-  "instructions": "Como jogar, em uma ou duas frases.",
-  "duration": 5,
+  "grades": ["6º ano", "7º ano", "8º ano", "9º ano"],
+  "tags": ["adição", "subtração", "cálculo mental", "corrida", "matemática"],
+  "description": "Corrida noturna de matemática onde cada conta de adição ou subtração acertada dá turbo ao carro para cruzar a linha de chegada antes que o tempo acabe.",
+  "instructions": "Leia o desafio na tela e clique na resposta correta (múltipla escolha ou verdadeiro/falso). Acertar aumenta sua velocidade; errar freia o carro e tira segundos do relógio. Complete as 10 rodadas antes de o tempo zerar.",
+  "duration": "2 a 4 minutos",
   "version": "1.0.0",
   "entry": "index.html",
   "cover": "cover.svg",
-  "createdAt": "2026-11-02"
+  "createdAt": "2026-12-01"
 }
