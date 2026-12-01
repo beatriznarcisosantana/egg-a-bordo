@@ -45,6 +45,7 @@ body {
   padding: 12px;
   display: flex;
   justify-content: center;
+  min-height: 100vh;
 }
 
 .container-jogo {
@@ -230,9 +231,15 @@ button:active {
   bottom: 0;
   right: 12px;
   width: 14px;
-  background-image: repeating-conic-gradient(#ffffff 0% 25%, #0f172a 0% 50%);
-  background-size: 14px 14px;
-  opacity: 0.35;
+  background-image: repeating-linear-gradient(
+    180deg,
+    #ffffff 0px,
+    #ffffff 8px,
+    #0f172a 8px,
+    #0f172a 16px
+  );
+  border-left: 2px dashed #ffffff;
+  opacity: 0.45;
 }
 
 .linha-chegada.visivel {
